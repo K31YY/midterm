@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923869894273",
+    "project_id": "btb212ss1app",
+    "storage_bucket": "btb212ss1app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923869894273:android:ac15159c3eed7332b91f80",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-BKY48dkhX2HtwjvBbezJ0ReJGysoFmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
